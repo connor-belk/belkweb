@@ -27,7 +27,7 @@ const Navbar = () => {
         aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
         aria-expanded={isOpen}
         aria-controls="mobile-navigation"
-        className="fixed z-10 bottom-8 right-8 bg-slate-800 rounded-full border-2 border-slate-600 p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300"
+        className="fixed z-10 bottom-8 right-8 bg-slate-200 dark:bg-slate-800 rounded-full border-2 border-slate-600 p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300"
       >
         {isOpen ? (
           <AiOutlineClose className="h-8 w-8" aria-hidden="true" />
@@ -41,7 +41,7 @@ const Navbar = () => {
       <div
         id="mobile-navigation"
         inert={!isOpen}
-        className={`fixed bottom-0 left-0 w-screen h-[85%] bg-slate-800 transition-all duration-300 ease-in-out
+        className={`fixed bottom-0 left-0 w-screen h-[85%] bg-slate-200 dark:bg-slate-800 transition-all duration-300 ease-in-out
     ${isOpen ? "translate-y-0" : "translate-y-full"}`}
       >
         <ul className="h-full text-4xl flex flex-col items-center justify-center gap-6 p-4">

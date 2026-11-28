@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">BW</title>
+  <style>
+    path { fill: #171717; }
+    @media (prefers-color-scheme: dark) {
+      path { fill: #ededed; }
+    }
+  </style>
+  <path fill-rule="evenodd" d="
+    M2 12H14C21 12 25 16 25 23C25 27 23 30 20 31
+    C24 32 27 35 27 41C27 48 22 52 15 52H2Z
+    M9 19V28H14C17 28 18 26 18 23.5S17 19 14 19Z
+    M9 35V45H15C18 45 20 43 20 40S18 35 15 35Z" />
+  <path d="M27 12H34L37 39L42 19H48L53 39L56 12H63L57 52H50L45 32L40 52H33Z" />
+</svg>

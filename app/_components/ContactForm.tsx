@@ -44,7 +44,7 @@ const ContactForm = () => {
             placeholder="Enter your name"
             required
             maxLength={CONTACT_LIMITS.name}
-            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 bg-slate-500/50 text-slate-200 border-none w-full"
+            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 dark:bg-slate-500/50 dark:text-slate-200 border border-black/50 dark:border-slate-400 w-full"
           />
         </div>
 
@@ -57,7 +57,7 @@ const ContactForm = () => {
             placeholder="Enter your email"
             required
             maxLength={CONTACT_LIMITS.email}
-            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 bg-slate-500/50 text-slate-200 border-none w-full"
+            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 dark:bg-slate-500/50 dark:text-slate-200 border border-black/50 dark:border-slate-400 w-full"
           />
         </div>
         <div className="flex flex-col items-center justify-center w-full gap-2">
@@ -66,7 +66,7 @@ const ContactForm = () => {
             name="subject"
             id="subject"
             required
-            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 bg-slate-500/50 text-slate-200 border-none w-full"
+            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 dark:bg-slate-500/50 dark:text-slate-200 border border-black/50 dark:border-slate-400 w-full"
           >
             <option value="" className="text-black">
               Select a Subject
@@ -91,7 +91,7 @@ const ContactForm = () => {
             rows={5}
             required
             maxLength={CONTACT_LIMITS.message}
-            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 bg-slate-500/50 text-slate-200 border-none w-full resize-none text-lg"
+            className="px-4 py-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 dark:bg-slate-500/50 dark:text-slate-200 border border-black/50 dark:border-slate-400 w-full"
           />
         </div>
         <button
