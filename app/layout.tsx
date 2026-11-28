@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Belk Web Development",
   description:
-    "Quick, Easy, and local Web Development and administration services for you.",
+    "Professional full-stack web development by Belk Web Development. Custom, responsive websites and apps built to grow your brand online.",
 };
 
 export default function RootLayout({
@@ -24,7 +24,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="flex flex-col h-[100%] overflow-x-hidden">
-      <body className={`flex flex-col h-[100%] ${geistMono.className}`}>
+      <body
+        className={`flex flex-col items-center h-screen ${geistMono.className} text-gray-200`}
+      >
         <Navbar />
         {children}
         <Footer />
