@@ -21,7 +21,14 @@ const Navbar = () => {
 
       {/* Mobile Nav Button Bottom Right of Screen (Absolute Positioning) */}
 
-      <button type="button" onClick={handleClick} aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={isOpen} aria-controls="mobile-navigation" className="fixed z-10 bottom-8 right-8 bg-slate-800 rounded-full border-2 border-slate-600 p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300">
+      <button
+        type="button"
+        onClick={handleClick}
+        aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+        aria-expanded={isOpen}
+        aria-controls="mobile-navigation"
+        className="fixed z-10 bottom-8 right-8 bg-slate-800 rounded-full border-2 border-slate-600 p-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300"
+      >
         {isOpen ? (
           <AiOutlineClose className="h-8 w-8" aria-hidden="true" />
         ) : (
@@ -49,7 +56,7 @@ const Navbar = () => {
             </Link>
           </li>
           <li>
-            <Link href={"/about"} onClick={handleClick}>
+            <Link href={"/#about"} onClick={handleClick}>
               About
             </Link>
           </li>
